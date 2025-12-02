@@ -1,0 +1,5 @@
+company_ein,expected,observed,pct_diff,severity
+11-1111111,60,21,-0.65,High
+22-2222222,45,11,-0.7555555555555555,High
+33-3333333,40,12,-0.7,High
+,,6,,Critical
